@@ -37,6 +37,8 @@ Existing SDR software
 
 The design choices made for Bifrost are remarkably similar to those of GNURadio (a good example of convergent evolution in software). However, Bifrost was designed from the ground up, using modern C++ and CUDA, with an emphasis on high-performance GPGPU processing.
 
+## Bifrost aims
+
 Bifrost aims to combine and expand upon the functionality of such packages as follows:
 
 * Designed for sustained high-throughput stream processing (with offline batch processing as a corollary).
