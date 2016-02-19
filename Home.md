@@ -48,3 +48,7 @@ Bifrost aims to combine and expand upon the functionality of such packages as fo
 * Built-in support for broadcasting of real-time monitoring data, plus tools for subscribing to and visualizing these data.
 * A library of generic plugins for common processing operations (e.g., packetize/depacketize, FFT, BLAS; potentially many more).
 In a nutshell, the goals are: Easy to use, easy to debug, performant enough to compete with best-in-class, and flexible enough to implement even advanced pipeline designs.
+
+## Quick overview
+
+[[From Midgaard to Asgaard: a quick tour of bifrost]]
