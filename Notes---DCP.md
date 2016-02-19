@@ -33,8 +33,8 @@ This pipeline would be started by running
 
 and bifrost will:
 * parse the JSON, 
-*figure out how tasks are connected, 
-*set up the ring buffers, 
+* figure out how tasks are connected, 
+* set up the ring buffers, 
 * start the tasks (in threads), 
 * bind the tasks to cores
 * start logging and ZMQ broadcast
