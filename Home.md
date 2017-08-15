@@ -1,3 +1,7 @@
+# Bifrost has moved!
+
+The latest incarnation of Bifrost is now hosted here: https://github.com/ledatelescope/bifrost
+
 ## Bifrost Overview
 
 Over the past year, we have developed a new pipeline
